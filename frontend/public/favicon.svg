@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#C0392B"/>
+  <!-- "CB" monogram -->
+  <text
+    x="32"
+    y="44"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="26"
+    font-weight="bold"
+    fill="#FFFFFF"
+    letter-spacing="-1"
+  >CB</text>
+</svg>
